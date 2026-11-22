@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 3,
+  "title": "Past Future",
+  "description": "A birthday reader for one or two. Enter your birthday and the Oracle reveals the day you were born, how rare your birthday is, your star sign, Chinese zodiac, life path number, birthstone, generation and what happened the year you were born. Or enter two birthdays and test your compatibility out of 100.",
+  "author": "jaychugstein",
+  "version": "1.0.0",
+  "date": "2026-11-22",
+  "genre": "Misc",
+  "license": "MIT",
+  "sourceUrl": "https://github.com/jaychugstein/Past-Future",
+  "binaries": [
+    {
+      "title": "Past Future",
+      "filename": "PastFuture.hex",
+      "device": "ArduboyFX",
+      "flashdata": "PastFuture-fxdata.bin",
+      "flashsave": "PastFuture-fxsave.bin",
+      "cartimage": "title.png",
+      "titleimage": "title.png"
+    }
+  ]
+}
